@@ -5,4 +5,4 @@ Welcome to the onedown wiki!
 ## Links
 [Google Code .puz Breakdown](https://code.google.com/archive/p/puz/wikis/FileFormat.wiki)
 
-[[Example .puz Files|Example .puz Files]]
+[[.puz Files|Example .puz Files]]
