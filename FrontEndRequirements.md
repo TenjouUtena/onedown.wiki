@@ -41,4 +41,19 @@ When as a solver I:
 
 ### TODO: Determine guess informatics.
 
+## Data
+
+### Square
+* Location of square (e.g. x,y)
+* Is this a black/blank square
+* What are the across and down clue associated with this square?
+* Do I draw aa number in this square
+* What is the current guess and owner/confidence of that guess
+  * Is this it's own data struct?  
+
+### Clues
+* Clue number
+* Clue text
+* x/y of first square
+* _Are all squares of clue filled?_ -- Can be determined trivially
 
