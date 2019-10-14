@@ -24,6 +24,11 @@ When as a solver I:
   * No:  Move cursor to that cell
   * Yes: Change current solving direction (Across/Down)
 
+### Navigate across cells with the keyboard (i.e. arrow keys)
+* Select the new cell in the appropriate direction
+* Set the solving direction to the direction traversed.
+* Skip black squares.
+
 ### Enter a guess:
 * Inform the server of the guess
 * Navigate to the "next" cell
@@ -32,3 +37,8 @@ When as a solver I:
 ### When a new cell is selected:
 * Inform server of current location
 * Hilight Across and Down clue for that cell
+
+
+### TODO: Determine guess informatics.
+
+
