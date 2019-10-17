@@ -3,3 +3,5 @@
 [.puz with "Marked" Squares (NYT April 9, 2014)](https://drive.google.com/file/d/1Uf4Cqc_wQ2M9GJ4OTDJygmwKX1soh825/view?usp=sharing) | [Squares.io Link](https://squares.io/s/fpasn37w)
 
 [.puz with Rebus (NYT June 9, 2014)](https://drive.google.com/open?id=1eWvSncsDFHpHKzmJotBGxjPKv7xbYpib) | [Squares.io Link](https://squares.io/s/k698wfq8)
+
+(WSJ Puz (WSJ October 17, 2019) | [Squares.io Link](https://squares.io/s/5w7jn2fc)
