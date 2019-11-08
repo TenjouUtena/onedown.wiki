@@ -4,4 +4,6 @@
 
 [.puz with Rebus (NYT June 9, 2014)](https://drive.google.com/open?id=1eWvSncsDFHpHKzmJotBGxjPKv7xbYpib) | [Squares.io Link](https://squares.io/s/k698wfq8)
 
+[.puz with Numeric Answers (NYT March 27, 2014)](https://drive.google.com/file/d/1d1vqajVu-U8v4QjbQ8DViSE6AT4Qgwdn/view?usp=sharing) | [Squares.io link](https://squares.io/s/bz9x7c32)
+
 [WSJ Puzzle (WSJ October 17, 2019)](https://drive.google.com/file/d/17M4N7nldrcygXXV00FvTPBl9wg8EsFel/view?usp=sharing) | [Squares.io Link](https://squares.io/s/5w7jn2fc)
